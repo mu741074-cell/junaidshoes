@@ -1,0 +1,6 @@
+{
+  "name": "Junaid Shoes",
+  "description": "Premium shoe store featuring collections of sports, casual, formal, kids shoes, and sandals with custom WhatsApp checkout and interactive shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
